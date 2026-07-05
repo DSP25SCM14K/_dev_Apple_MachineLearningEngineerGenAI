@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dev Kumar - Machine Learning and GenAI engineer portfolio focused on RAG systems, agents, distributed ML, evaluation, and production AI platforms.">
+  <title>Dev Kumar | Machine Learning Engineer - GenAI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="systemCanvas" aria-hidden="true"></canvas>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Dev Kumar home">
+      <span class="brand-mark">DK</span>
+      <span>Dev Kumar</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#systems">Systems</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#research">Research</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section-band">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Machine Learning Engineer - GenAI</p>
+        <h1>Production AI systems that move from prototype to measurable impact.</h1>
+        <p class="hero-text">
+          I build LLM applications, RAG pipelines, agentic workflows, and distributed ML infrastructure with the discipline to evaluate, explain, and ship them.
+        </p>
+        <div class="dynamic-line" aria-live="polite">
+          <span class="dynamic-label">Currently sharpening</span>
+          <span id="rotatingText">grounded RAG evaluation loops</span>
+        </div>
+        <div class="hero-actions" aria-label="Profile links">
+          <a class="button primary" href="#projects">Explore Work</a>
+          <a class="button ghost" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="button ghost" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" aria-label="Generative AI systems illustration">
+        <img src="assets/genai-ml-systems-hero.png" alt="Dark cinematic visualization of GenAI pipelines, vector search, GPU inference, evaluation panels, and orchestration lanes.">
+        <div class="signal-card latency">
+          <span>Inference path</span>
+          <strong>sub-second</strong>
+        </div>
+        <div class="signal-card quality">
+          <span>Relevance lift</span>
+          <strong>30-35%</strong>
+        </div>
+        <div class="signal-card scale">
+          <span>Daily users</span>
+          <strong>1K+</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="metrics-grid section-wrap reveal" aria-label="Selected measurable outcomes">
+      <article>
+        <span class="metric-value" data-count="35">35</span><span class="metric-unit">%</span>
+        <p>recommendation and candidate-search relevance improvement through retrieval tuning and agent design.</p>
+      </article>
+      <article>
+        <span class="metric-value" data-count="75">75</span><span class="metric-unit"> min</span>
+        <p>batch embedding and indexing window after parallelizing parsing, embedding, and scoring with Ray.</p>
+      </article>
+      <article>
+        <span class="metric-value" data-count="60">60</span><span class="metric-unit">%</span>
+        <p>manual pipeline intervention reduction through Airflow DAGs, retry policies, backfills, and alerting.</p>
+      </article>
+      <article>
+        <span class="metric-value" data-count="99">99</span><span class="metric-unit">.99%</span>
+        <p>uptime on cloud-native services supporting enterprise data and downstream ML use cases.</p>
+      </article>
+    </section>
+
+    <section id="systems" class="section-wrap systems-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Systems View</p>
+        <h2>From question to shipped intelligence.</h2>
+        <p>
+          My strongest work sits at the intersection of model quality, data flow, runtime reliability, and clear communication. The loop below is how I keep AI work grounded in observable behavior.
+        </p>
+      </div>
+
+      <div class="architecture-shell reveal">
+        <div class="diagram-line top-line" aria-hidden="true"></div>
+        <div class="diagram-node problem">
+          <span>01</span>
+          <strong>Frame</strong>
+          <p>Translate product goals into measurable model behavior and failure modes.</p>
+        </div>
+        <div class="diagram-node ingest">
+          <span>02</span>
+          <strong>Ingest</strong>
+          <p>Chunk, embed, validate, and refresh knowledge from changing corpora.</p>
+        </div>
+        <div class="diagram-node retrieve">
+          <span>03</span>
+          <strong>Retrieve</strong>
+          <p>Tune metadata filters, top-k, reranking, and vector search quality.</p>
+        </div>
+        <div class="diagram-node tune">
+          <span>04</span>
+          <strong>Adapt</strong>
+          <p>Prepare LoRA and QLoRA workflows with checkpoints and traceable experiments.</p>
+        </div>
+        <div class="diagram-node evaluate">
+          <span>05</span>
+          <strong>Evaluate</strong>
+          <p>Measure grounding, hallucination risk, latency, throughput, and drift.</p>
+        </div>
+        <div class="diagram-node serve">
+          <span>06</span>
+          <strong>Serve</strong>
+          <p>Deploy agentic inference on APIs, containers, Kubernetes, and cloud compute.</p>
+        </div>
+      </div>
+
+      <div class="practice-grid reveal">
+        <article>
+          <h3>Quality Before Volume</h3>
+          <p>Evaluation sets, query traces, and retrieval diagnostics make GenAI behavior discussable instead of mysterious.</p>
+        </article>
+        <article>
+          <h3>Fast Enough To Learn</h3>
+          <p>Ray workers, async batching, and Airflow orchestration turn slow data refreshes into repeatable iteration cycles.</p>
+        </article>
+        <article>
+          <h3>Clear Enough To Trust</h3>
+          <p>Technical decisions land better when executives can see the tradeoffs, risks, and measurable improvements.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="section-wrap">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Experience</p>
+        <h2>Production work across GenAI, ML data platforms, and distributed services.</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="role-card reveal">
+          <div class="role-top">
+            <div>
+              <h3>Sprouts AI</h3>
+              <p>Software Engineer - Machine Learning / GenAI</p>
+            </div>
+            <span>Mar 2025 - Present</span>
+          </div>
+          <ul class="experience-list">
+            <li>Improved candidate-search relevance 30-35% and cut recruiter review time 40% by building RAG ingestion and retrieval pipelines over 50K+ candidate profiles, 15K+ job descriptions, and 100K+ document chunks, tuning chunking (500-1,000 tokens), top-k retrieval, and metadata filtering.</li>
+            <li>Delivered an AI hiring agent platform end to end, from problem statement and proof of concept to production deployment, orchestrating LLM inference and agentic workflows (LangChain, OpenAI Responses API) at sub-second latency for 1K+ daily users.</li>
+            <li>Cut batch embedding and indexing time from 3-4 hours to under 75 minutes by parallelizing document parsing, embedding generation, and batch scoring across 8-16 Ray workers, with batching and async processing lifting throughput 2-3x.</li>
+            <li>Reduced manual pipeline intervention 50-60% by orchestrating ML workflows as Apache Airflow DAGs (8-12 tasks: ingestion, embedding refresh, batch scoring, evaluation) with retry policies, backfills, dependency management, and alerting.</li>
+            <li>Strengthened GenAI reliability by preparing LLM fine-tuning workflows (5K-25K instruction examples, LoRA/QLoRA, checkpointing, experiment tracking) and RAG evaluation benchmarks of 50-100 queries tracking grounding and hallucination risk; presented findings to executives.</li>
+          </ul>
+        </article>
+
+        <article class="role-card reveal">
+          <div class="role-top">
+            <div>
+              <h3>Resilience Inc</h3>
+              <p>Software Engineer - ML & Data</p>
+            </div>
+            <span>Aug 2023 - Mar 2025</span>
+          </div>
+          <ul class="experience-list">
+            <li>Improved usability across 10K+ users and cut page load time 30% by architecting Python backend services and APIs supporting ML-driven personalization and recommendation features.</li>
+            <li>Enabled data-driven decisions for product and leadership by building data pipelines for ad-hoc statistical analyses and business intelligence dashboards, partnering closely with data engineers.</li>
+            <li>Boosted student engagement 40% by shipping the Selena social-emotional learning app through Agile cross-functional delivery with continuous deployment to production.</li>
+          </ul>
+        </article>
+
+        <article class="role-card reveal">
+          <div class="role-top">
+            <div>
+              <h3>Tata Steel</h3>
+              <p>Software Engineer - Data & ML Platform</p>
+            </div>
+            <span>Apr 2018 - Aug 2023</span>
+          </div>
+          <ul class="experience-list">
+            <li>Achieved 40% faster API response and 99.99% uptime by architecting cloud-native Java and Python microservices powering enterprise data pipelines for manufacturing operations and downstream ML use cases.</li>
+            <li>Cut manual processing time 60% by building end-to-end data and model training pipelines for Learning & Development, IRIS, and Coaching workflows in a large-scale manufacturing environment.</li>
+            <li>Improved operational decision-making by delivering statistical analyses and business intelligence reporting on plant and process data, presenting findings to engineering and operations leadership.</li>
+            <li>Led and mentored a cross-functional engineering team through the full SDLC, driving Agile practices, CI/CD automation, deployment monitoring, and post-deployment incident triage at enterprise scale.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section-wrap">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Project Gallery</p>
+        <h2>Source and demo links for every featured project.</h2>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card reveal" data-theme="ai">
+          <div class="project-top">
+            <span>Agentic AI</span>
+            <h3>AgentFlow</h3>
+          </div>
+          <p>OpenAI Agent SDK orchestration patterns for tool use, routing, and agent workflows.</p>
+          <div class="project-links">
+            <a class="source-link" href="https://github.com/devthedevil/openAI-Agent-SDK" target="_blank" rel="noreferrer">Source</a>
+            <a class="demo-link" href="https://github.com/devthedevil/openAI-Agent-SDK" target="_blank" rel="noreferrer">Demo</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-theme="ai">
+          <div class="project-top">
+            <span>LangGraph</span>
+            <h3>AskMyStore</h3>
+          </div>
+          <p>Retail assistant with graph orchestration, stateful workflow paths, and deployed user experience.</p>
+          <div class="project-links">
+            <a class="source-link" href="https://github.com/devthedevil/AskMyStore" target="_blank" rel="noreferrer">Source</a>
+            <a class="demo-link" href="https://ask-my-store.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-theme="ai">
+          <div class="project-top">
+            <span>LangChain</span>
+            <h3>Chat With Search</h3>
+          </div>
+          <p>LLM application that combines search grounding with conversational retrieval and response generation.</p>
+          <div class="project-links">
+            <a class="source-link" href="https://github.com/devthedevil/LangChain-Chat-with-Search" target="_blank" rel="noreferrer">Source</a>
+            <a class="demo-link" href="https://github.com/devthedevil/LangChain-Chat-with-Search" target="_blank" rel="noreferrer">Demo</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-theme="ai">
+          <div class="project-top">
+            <span>Protocol</span>
+            <h3>MCP</h3>
+          </div>
+          <p>Model Context Protocol experiments for connecting AI systems to tools and contextual data sources.</p>
+          <div class="project-links">
+            <a class="source-link" href="https://github.com/devthedevil/MCP" target="_blank" rel="noreferrer">Source</a>
+            <a class="demo-link" href="https://github.com/devthedevil/MCP" target="_blank" rel="noreferrer">Demo</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-theme="finance">
+          <div class="project-top">
+            <span>Markets</span>
+            <h3>TradeSentinel</h3>
+          </div>
+          <p>Trading intelligence interface for market monitoring, signal exploration, and production-style dashboards.</p>
+          <div class="project-links">
+            <a class="source-link" href="https://github.com/devthedevil/tradesentinel" target="_blank" rel="noreferrer">Source</a>
+            <a class="demo-link" href="https://tradesentinel.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-theme="ml">
+          <div class="project-top">
+            <span>IEEE Research</span>
+            <h3>Movie Recommendation Study</h3>
+          </div>
+          <p>Feature engineering and recommender-system analysis published through IEEE with reproducible notebook code.</p>
+          <div class="project-links">
+            <a class="source-link" href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source</a>
+            <a class="demo-link" href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Demo</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-theme="data">
+          <div class="project-top">
+            <span>Data Pipeline</span>
+            <h3>Real-time Stock Market Analysis</h3>
+          </div>
+          <p>Streaming data pipeline for market analysis, ingestion, processing, and analytical visualization.</p>
+          <div class="project-links">
+            <a class="source-link" href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis" target="_blank" rel="noreferrer">Source</a>
+            <a class="demo-link" href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis" target="_blank" rel="noreferrer">Demo</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-theme="systems">
+          <div class="project-top">
+            <span>Low Latency</span>
+            <h3>CME MDP 3.0 Feed Handler</h3>
+          </div>
+          <p>Market-data multicast feed handler focused on performance-oriented systems programming.</p>
+          <div class="project-links">
+            <a class="source-link" href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-" target="_blank" rel="noreferrer">Source</a>
+            <a class="demo-link" href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-" target="_blank" rel="noreferrer">Demo</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-theme="systems">
+          <div class="project-top">
+            <span>Kernel</span>
+            <h3>Character Device Driver</h3>
+          </div>
+          <p>Linux character-device driver work exploring kernel interfaces, memory access, and systems behavior.</p>
+          <div class="project-links">
+            <a class="source-link" href="https://github.com/devthedevil/Character-Device-Driver" target="_blank" rel="noreferrer">Source</a>
+            <a class="demo-link" href="https://github.com/devthedevil/Character-Device-Driver" target="_blank" rel="noreferrer">Demo</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-theme="systems">
+          <div class="project-top">
+            <span>Operating Systems</span>
+            <h3>Experimental OS</h3>
+          </div>
+          <p>EXPOS project covering OS internals, process behavior, low-level programming, and execution models.</p>
+          <div class="project-links">
+            <a class="source-link" href="https://github.com/devthedevil/EXPOS" target="_blank" rel="noreferrer">Source</a>
+            <a class="demo-link" href="https://github.com/devthedevil/EXPOS" target="_blank" rel="noreferrer">Demo</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-theme="hardware">
+          <div class="project-top">
+            <span>Computer Architecture</span>
+            <h3>16-Bit RISC Processor</h3>
+          </div>
+          <p>Hardware-lab implementation exploring CPU datapaths, instruction flow, and processor-level design.</p>
+          <div class="project-links">
+            <a class="source-link" href="https://github.com/devthedevil/Hardware-lab" target="_blank" rel="noreferrer">Source</a>
+            <a class="demo-link" href="https://github.com/devthedevil/Hardware-lab" target="_blank" rel="noreferrer">Demo</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-theme="web">
+          <div class="project-top">
+            <span>React</span>
+            <h3>Strangers</h3>
+          </div>
+          <p>React application with deployed frontend experience, API interactions, and production hosting.</p>
+          <div class="project-links">
+            <a class="source-link" href="https://github.com/devthedevil/Strangers" target="_blank" rel="noreferrer">Source</a>
+            <a class="demo-link" href="https://strangers-react.vercel.app/" target="_blank" rel="noreferrer">Demo</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-theme="web">
+          <div class="project-top">
+            <span>Product</span>
+            <h3>HireLoop</h3>
+          </div>
+          <p>Hiring workflow application that connects candidate operations, product thinking, and full-stack delivery.</p>
+          <div class="project-links">
+            <a class="source-link" href="https://github.com/devthedevil/hireloop" target="_blank" rel="noreferrer">Source</a>
+            <a class="demo-link" href="https://github.com/devthedevil/hireloop" target="_blank" rel="noreferrer">Demo</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-theme="mobile">
+          <div class="project-top">
+            <span>iOS</span>
+            <h3>Pitch Perfect</h3>
+          </div>
+          <p>iOS app for audio capture and playback transformations, built as a mobile engineering exercise.</p>
+          <div class="project-links">
+            <a class="source-link" href="https://github.com/devthedevil/Pitch_Perfect" target="_blank" rel="noreferrer">Source</a>
+            <a class="demo-link" href="https://github.com/devthedevil/Pitch_Perfect" target="_blank" rel="noreferrer">Demo</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-theme="mobile">
+          <div class="project-top">
+            <span>Android</span>
+            <h3>TicTacToe Game</h3>
+          </div>
+          <p>Android game implementation covering interaction states, mobile UI behavior, and app structure.</p>
+          <div class="project-links">
+            <a class="source-link" href="https://github.com/devthedevil/TicTacToe-Game" target="_blank" rel="noreferrer">Source</a>
+            <a class="demo-link" href="https://github.com/devthedevil/TicTacToe-Game" target="_blank" rel="noreferrer">Demo</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-theme="cloud">
+          <div class="project-top">
+            <span>Kubernetes</span>
+            <h3>Voting App</h3>
+          </div>
+          <p>Kubernetes deployment project demonstrating container orchestration and application operations.</p>
+          <div class="project-links">
+            <a class="source-link" href="https://github.com/devthedevil/Kubernetes-K8" target="_blank" rel="noreferrer">Source</a>
+            <a class="demo-link" href="https://github.com/devthedevil/Kubernetes-K8" target="_blank" rel="noreferrer">Demo</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="research" class="section-wrap research-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Research & Proof</p>
+        <h2>Recommendation systems, evaluation habits, and reusable AI patterns.</h2>
+      </div>
+
+      <div class="research-grid">
+        <article class="research-card reveal">
+          <span>Publication</span>
+          <h3>Comparative Study of Movie Recommendation Systems using Feature Engineering</h3>
+          <p>IEEE-published work that carries into practical retrieval and ranking decisions: features, evaluation, and measurable quality improvement.</p>
+          <div class="project-links">
+            <a class="source-link" href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source</a>
+            <a class="demo-link" href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Paper</a>
+            <a class="demo-link" href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">Certificate</a>
+          </div>
+        </article>
+
+        <article class="research-card reveal">
+          <span>Focus</span>
+          <h3>LLM Reliability Stack</h3>
+          <p>RAG evaluation, hallucination risk tracking, metadata filtering, instruction data preparation, model checkpoints, and review-ready metrics.</p>
+          <div class="stack-cloud" aria-label="Key technical strengths">
+            <span>RAG</span>
+            <span>LlamaIndex</span>
+            <span>LangGraph</span>
+            <span>Ray</span>
+            <span>Airflow</span>
+            <span>Kubernetes</span>
+            <span>LoRA</span>
+            <span>QLoRA</span>
+            <span>FastAPI</span>
+            <span>Python</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section-wrap contact-section reveal">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2>Let the work speak clearly.</h2>
+        <p>Chicago-based software engineer building machine learning products, GenAI systems, and production data platforms.</p>
+      </div>
+      <div class="contact-actions">
+        <a class="button primary" href="mailto:devkumar.dklv@gmail.com">devkumar.dklv@gmail.com</a>
+        <a class="button ghost" href="tel:+13125328223">+1-312-532-8223</a>
+        <a class="button ghost" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub Profile</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
